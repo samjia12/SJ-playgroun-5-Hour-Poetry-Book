@@ -37,13 +37,53 @@
   </head>
   <body data-theme="dusk">
     <a class="skip-link" href="#poetry-book">Skip to the poetry book</a>
+
     <div class="backdrop" aria-hidden="true">
       <div class="backdrop__glow"></div>
       <div class="backdrop__lines"></div>
       <div class="backdrop__grain"></div>
     </div>
 
-    <header class="hero" id="top">
+    <aside
+      class="overview-drawer"
+      id="overview-drawer"
+      aria-hidden="true"
+      aria-labelledby="overview-title"
+    >
+      <div class="overview-drawer__backdrop" data-close-overview></div>
+      <div
+        class="overview-drawer__panel"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="overview-title"
+      >
+        <div class="overview-drawer__header">
+          <div>
+            <p class="eyebrow">Poem overview</p>
+            <h2 id="overview-title">Jump to any road</h2>
+          </div>
+          <button
+            class="icon-button"
+            id="close-overview"
+            type="button"
+            aria-label="Close overview"
+          >
+            <span aria-hidden="true">&times;</span>
+          </button>
+        </div>
+        <p class="overview-drawer__intro">
+          Twenty short routes, each with its own weather, quiet, and pace.
+        </p>
+        <div
+          class="overview-list"
+          id="overview-list"
+          role="list"
+          aria-label="All poems"
+        ></div>
+      </div>
+    </aside>
+
+    <header class="hero" id="cover">
       <div class="hero__copy">
         <p class="eyebrow">Weekend Drive Escape / Poetry Edition</p>
         <h1>5-Hour Poetry Book</h1>
@@ -89,13 +129,20 @@
             class="cover-card__image"
             src="assets/images/cover-poster.svg"
             alt=""
+            width="1200"
+            height="1600"
+            decoding="async"
           />
         </div>
       </div>
     </header>
 
     <main>
-      <section class="book-section" id="poetry-book" aria-labelledby="book-title">
+      <section
+        class="book-section"
+        id="poetry-book"
+        aria-labelledby="book-title"
+      >
         <div class="section-head">
           <div>
             <p class="eyebrow">A digital road journal</p>
@@ -107,6 +154,39 @@
           </div>
         </div>
 
+        <div class="reading-chrome" id="reading-chrome">
+          <div class="reading-chrome__meta">
+            <p class="reading-chrome__index" id="chrome-index">01 / 20</p>
+            <div class="reading-chrome__title-wrap">
+              <p class="reading-chrome__label">Now reading</p>
+              <p class="reading-chrome__title" id="chrome-title">
+                Where the Guardrail Turns Silver
+              </p>
+            </div>
+          </div>
+
+          <div class="reading-chrome__actions">
+            <button
+              class="button button--ghost button--compact"
+              id="chrome-theme-toggle"
+              type="button"
+              aria-pressed="false"
+            >
+              Dusk Mode
+            </button>
+            <button
+              class="button button--ghost button--compact"
+              id="open-overview"
+              type="button"
+              aria-haspopup="dialog"
+              aria-expanded="false"
+              aria-controls="overview-drawer"
+            >
+              Overview
+            </button>
+          </div>
+        </div>
+
         <div class="book-controls">
           <div class="book-controls__left">
             <button
@@ -115,7 +195,7 @@
               type="button"
               aria-label="Go to previous poem"
             >
-              <span aria-hidden="true">←</span>
+              <span aria-hidden="true">&larr;</span>
             </button>
             <div class="page-indicator" aria-live="polite">
               <span id="page-current">01</span>
@@ -128,13 +208,13 @@
               type="button"
               aria-label="Go to next poem"
             >
-              <span aria-hidden="true">→</span>
+              <span aria-hidden="true">&rarr;</span>
             </button>
           </div>
 
           <div class="book-controls__right">
             <button
-              class="button button--ghost"
+              class="button button--ghost button--compact"
               id="shuffle-page"
               type="button"
               aria-label="Jump to a random poem"
@@ -148,15 +228,23 @@
           <div class="progress-line" id="progress-line"></div>
         </div>
 
-        <p class="book-hint">
+        <p class="book-hint" id="book-hint">
           Swipe on mobile, drag on desktop, or use your keyboard arrows.
         </p>
 
+        <div
+          class="sr-only"
+          id="page-status"
+          role="status"
+          aria-live="polite"
+          aria-atomic="true"
+        ></div>
         <div
           class="speech-status"
           id="speech-status"
           role="status"
           aria-live="polite"
+          aria-atomic="true"
         ></div>
 
         <div class="book-shell">
@@ -166,11 +254,12 @@
             tabindex="0"
             role="region"
             aria-label="Horizontally scrollable poetry book"
+            aria-describedby="book-hint"
           ></div>
         </div>
       </section>
 
-      <section class="closing" id="closing" aria-labelledby="closing-title">
+      <section class="closing" id="end" aria-labelledby="closing-title">
         <div class="closing__card">
           <p class="eyebrow">Last page, still moving</p>
           <h2 id="closing-title">Choose Your Next Five Hours</h2>
@@ -179,7 +268,11 @@
             with.
           </p>
           <div class="closing__actions">
-            <button class="button button--primary" id="start-again" type="button">
+            <button
+              class="button button--primary"
+              id="start-again"
+              type="button"
+            >
               Start Again
             </button>
             <button class="button button--ghost" id="share-book" type="button">
