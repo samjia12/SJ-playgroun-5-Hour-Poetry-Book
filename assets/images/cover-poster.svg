@@ -1,0 +1,37 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 1600" role="img" aria-labelledby="title desc">
+  <title id="title">5-Hour Poetry Book cover</title>
+  <desc id="desc">Editorial placeholder cover artwork for the 5-Hour Poetry Book project</desc>
+  <defs>
+    <linearGradient id="coverBg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#223549" />
+      <stop offset="46%" stop-color="#7e6a55" />
+      <stop offset="100%" stop-color="#16110d" />
+    </linearGradient>
+    <radialGradient id="coverGlow" cx="50%" cy="24%" r="42%">
+      <stop offset="0%" stop-color="rgba(240, 210, 165, 0.9)" />
+      <stop offset="46%" stop-color="rgba(240, 210, 165, 0.15)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0)" />
+    </radialGradient>
+    <filter id="coverGrain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.8" numOctaves="2" seed="24" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.08" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+  <rect width="1200" height="1600" fill="url(#coverBg)" />
+  <circle cx="610" cy="300" r="340" fill="url(#coverGlow)" />
+  <path d="M0,1040 C220,920 360,860 582,920 C770,968 964,1120 1200,1010 L1200,1600 L0,1600 Z" fill="rgba(12,9,7,0.52)" />
+  <path d="M774,1600 C702,1280 660,1044 620,840 C586,662 596,470 664,270" fill="none" stroke="rgba(18,14,12,0.9)" stroke-width="260" stroke-linecap="round" />
+  <path d="M774,1600 C702,1280 660,1044 620,840 C586,662 596,470 664,270" fill="none" stroke="rgba(255,237,213,0.42)" stroke-width="7" stroke-dasharray="22 26" stroke-linecap="round" />
+  <rect width="1200" height="1600" fill="rgba(255,255,255,0.02)" filter="url(#coverGrain)" />
+  <g transform="translate(118 130)">
+    <text x="0" y="0" font-family="Manrope, Arial, sans-serif" font-size="22" letter-spacing="4.8" fill="rgba(255,248,241,0.8)">WEEKEND DRIVE ESCAPE / POETRY EDITION</text>
+    <text x="0" y="320" font-family="Cormorant Garamond, Georgia, serif" font-size="154" font-weight="600" fill="rgba(255,248,241,0.96)">5-Hour</text>
+    <text x="0" y="448" font-family="Cormorant Garamond, Georgia, serif" font-size="154" font-weight="600" fill="rgba(255,248,241,0.96)">Poetry</text>
+    <text x="0" y="576" font-family="Cormorant Garamond, Georgia, serif" font-size="154" font-weight="600" fill="rgba(255,248,241,0.96)">Book</text>
+    <text x="0" y="694" font-family="Manrope, Arial, sans-serif" font-size="30" fill="rgba(255,248,241,0.78)">Twenty short poems for roads that begin before the weekend fully does.</text>
+    <text x="0" y="1320" font-family="Manrope, Arial, sans-serif" font-size="26" fill="rgba(255,248,241,0.84)">Swipe slowly. Read aloud. Leave lighter.</text>
+  </g>
+</svg>

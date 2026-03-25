@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Golden Grassland Drive placeholder art</title>
+  <desc id="desc">Abstract scenic placeholder artwork for Where the Grass Leans Gold</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C18C49" />
+      <stop offset="55%" stop-color="#E2C58C" />
+      <stop offset="100%" stop-color="#1a1512" />
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="1" x2="0.65" y2="0">
+      <stop offset="0%" stop-color="#15110f" />
+      <stop offset="100%" stop-color="#6b5545" />
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="35%" r="40%">
+      <stop offset="0%" stop-color="rgba(193, 140, 73, 0.95)" />
+      <stop offset="38%" stop-color="rgba(193, 140, 73, 0.34)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0)" />
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="38" /></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="2" seed="19" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.08" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)" />
+  <rect width="1600" height="1000" fill="rgba(193, 140, 73, 0.18)" />
+  <circle cx="1240" cy="392" r="220" fill="url(#sun)" filter="url(#blur)" />
+  
+  <path d="M0,1000 L0,673.2899961725132 L 228.57142857142858,589.7710740627342 L 457.14285714285717,535.2685573047561 L 685.7142857142858,542.7785210293289 L 914.2857142857143,603.0075848952144 L 1142.857142857143,672.4707279123884 L 1371.4285714285716,705.7819236739475 L 1600,687.8829554145797 L1600,1000 Z" fill="rgba(16, 12, 10, 0.58)" />
+  <path d="M0,1000 L0,686.7960390844125 L 266.6666666666667,747.2669332048481 L 533.3333333333334,810.5928276380638 L 800,837.4660786235584 L 1066.6666666666667,815.6244412588688 L 1333.3333333333335,766.7491937744616 L 1600,728.5376021488025 L1600,1000 Z" fill="rgba(16, 12, 10, 0.84)" />
+  <path d="M621.6547632050994,1000 C792.9873464250642,760 892.1014450736355,490 923.4624347490344,230" fill="none" stroke="url(#road)" stroke-width="220" stroke-linecap="round" />
+  <path d="M621.6547632050994,1000 C792.9873464250642,760 892.1014450736355,490 923.4624347490344,230" fill="none" stroke="rgba(255, 242, 225, 0.44)" stroke-width="6" stroke-dasharray="22 24" stroke-linecap="round" />
+  <path d="M110,840 C360,720 650,710 940,790 C1160,852 1340,844 1515,770" fill="none" stroke="rgba(226, 197, 140, 0.28)" stroke-width="3" opacity="0.9" />
+  <rect width="1600" height="1000" fill="rgba(255,255,255,0.02)" filter="url(#grain)" />
+
+  <g transform="translate(92 86)">
+    <rect width="270" height="38" rx="19" fill="rgba(255,248,241,0.14)" stroke="rgba(255,248,241,0.24)" />
+    <text x="24" y="25" font-family="Manrope, Arial, sans-serif" font-size="18" letter-spacing="3.2" fill="rgba(255,248,241,0.88)">GOLDEN GRASSLAND DRIVE</text>
+  </g>
+
+  <g transform="translate(92 760)">
+    <text x="0" y="0" font-family="Cormorant Garamond, Georgia, serif" font-size="72" font-weight="600" fill="rgba(255,248,241,0.96)">Where the Grass Leans Gold</text>
+    <text x="0" y="54" font-family="Manrope, Arial, sans-serif" font-size="24" fill="rgba(255,248,241,0.82)">About five hours through fields lit from within</text>
+  </g>
+</svg>

@@ -1,0 +1,49 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1600 1000" role="img" aria-labelledby="title desc">
+  <title id="title">Lake Loop placeholder art</title>
+  <desc id="desc">Abstract scenic placeholder artwork for A Lake Keeping Its Own Weather</desc>
+  <defs>
+    <linearGradient id="sky" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#87A8B7" />
+      <stop offset="55%" stop-color="#D8D0BA" />
+      <stop offset="100%" stop-color="#1a1512" />
+    </linearGradient>
+    <linearGradient id="road" x1="0" y1="1" x2="0.65" y2="0">
+      <stop offset="0%" stop-color="#15110f" />
+      <stop offset="100%" stop-color="#6b5545" />
+    </linearGradient>
+    <radialGradient id="sun" cx="50%" cy="35%" r="40%">
+      <stop offset="0%" stop-color="rgba(216, 208, 186, 0.95)" />
+      <stop offset="38%" stop-color="rgba(216, 208, 186, 0.34)" />
+      <stop offset="100%" stop-color="rgba(255,255,255,0)" />
+    </radialGradient>
+    <filter id="blur"><feGaussianBlur stdDeviation="38" /></filter>
+    <filter id="grain">
+      <feTurbulence type="fractalNoise" baseFrequency="0.95" numOctaves="2" seed="14" />
+      <feColorMatrix type="saturate" values="0" />
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.08" />
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1600" height="1000" fill="url(#sky)" />
+  <rect width="1600" height="1000" fill="rgba(135, 168, 183, 0.18)" />
+  <circle cx="1240" cy="392" r="220" fill="url(#sun)" filter="url(#blur)" />
+  
+  <path d="M0,1000 L0,499.6137575356015 L 228.57142857142858,539.5982063983847 L 457.14285714285717,633.2755923655897 L 685.7142857142858,722.3850571876084 L 914.2857142857143,750.5066821371508 L 1142.857142857143,702.5096753950173 L 1371.4285714285716,614.1887827962342 L 1600,545.331399321123 L1600,1000 Z" fill="rgba(16, 12, 10, 0.58)" />
+  <path d="M0,1000 L0,844.6778191213035 L 266.6666666666667,850.7710340551128 L 533.3333333333334,813.9000423359373 L 800,757.3045398253469 L 1066.6666666666667,716.955745964004 L 1333.3333333333335,716.3572085602867 L 1600,750.8317689452934 L1600,1000 Z" fill="rgba(16, 12, 10, 0.84)" />
+  <path d="M653.0027413973295,1000 C832.3967367487992,760 770.1913854939229,490 811.6540846776243,230" fill="none" stroke="url(#road)" stroke-width="220" stroke-linecap="round" />
+  <path d="M653.0027413973295,1000 C832.3967367487992,760 770.1913854939229,490 811.6540846776243,230" fill="none" stroke="rgba(255, 242, 225, 0.44)" stroke-width="6" stroke-dasharray="22 24" stroke-linecap="round" />
+  <path d="M110,840 C360,720 650,710 940,790 C1160,852 1340,844 1515,770" fill="none" stroke="rgba(216, 208, 186, 0.28)" stroke-width="3" opacity="0.9" />
+  <rect width="1600" height="1000" fill="rgba(255,255,255,0.02)" filter="url(#grain)" />
+
+  <g transform="translate(92 86)">
+    <rect width="270" height="38" rx="19" fill="rgba(255,248,241,0.14)" stroke="rgba(255,248,241,0.24)" />
+    <text x="24" y="25" font-family="Manrope, Arial, sans-serif" font-size="18" letter-spacing="3.2" fill="rgba(255,248,241,0.88)">LAKE LOOP</text>
+  </g>
+
+  <g transform="translate(92 760)">
+    <text x="0" y="0" font-family="Cormorant Garamond, Georgia, serif" font-size="72" font-weight="600" fill="rgba(255,248,241,0.96)">A Lake Keeping Its Own Weather</text>
+    <text x="0" y="54" font-family="Manrope, Arial, sans-serif" font-size="24" fill="rgba(255,248,241,0.82)">Five gentle hours following water&apos;s patience</text>
+  </g>
+</svg>

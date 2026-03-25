@@ -1,0 +1,201 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta
+      name="viewport"
+      content="width=device-width, initial-scale=1, viewport-fit=cover"
+    />
+    <title>5-Hour Poetry Book</title>
+    <meta
+      name="description"
+      content="A poetic digital book of short road-trip poems for weekend escapes."
+    />
+    <meta name="theme-color" content="#15120f" />
+    <meta property="og:title" content="5-Hour Poetry Book" />
+    <meta
+      property="og:description"
+      content="A poetic digital book of short road-trip poems for weekend escapes."
+    />
+    <meta property="og:type" content="website" />
+    <meta property="og:image" content="assets/images/cover-poster.svg" />
+    <meta name="twitter:card" content="summary_large_image" />
+    <meta name="twitter:title" content="5-Hour Poetry Book" />
+    <meta
+      name="twitter:description"
+      content="A poetic digital book of short road-trip poems for weekend escapes."
+    />
+    <meta name="twitter:image" content="assets/images/cover-poster.svg" />
+    <link rel="icon" type="image/svg+xml" href="assets/favicon.svg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Manrope:wght@400;500;600;700&family=Cormorant+Garamond:wght@500;600;700&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body data-theme="dusk">
+    <a class="skip-link" href="#poetry-book">Skip to the poetry book</a>
+    <div class="backdrop" aria-hidden="true">
+      <div class="backdrop__glow"></div>
+      <div class="backdrop__lines"></div>
+      <div class="backdrop__grain"></div>
+    </div>
+
+    <header class="hero" id="top">
+      <div class="hero__copy">
+        <p class="eyebrow">Weekend Drive Escape / Poetry Edition</p>
+        <h1>5-Hour Poetry Book</h1>
+        <p class="hero__subtitle">
+          Twenty short poems for roads that begin before the weekend fully
+          does.
+        </p>
+        <p class="hero__supporting">
+          Swipe through mountain bends, coastlines, deserts, rain roads, and
+          dusk highways.
+        </p>
+        <div class="hero__actions">
+          <button class="button button--primary" id="open-book" type="button">
+            Open the Book
+          </button>
+          <button
+            class="button button--ghost"
+            id="theme-toggle"
+            type="button"
+            aria-pressed="false"
+          >
+            Switch to Light Mode
+          </button>
+        </div>
+      </div>
+
+      <div class="hero__cover" aria-hidden="true">
+        <div class="cover-card">
+          <div class="cover-card__inner">
+            <p class="cover-card__chapter">Road volume one</p>
+            <h2>5-Hour<br />Poetry Book</h2>
+            <p class="cover-card__line">
+              Twenty scenes, one weekend, enough distance to hear yourself
+              again.
+            </p>
+            <div class="cover-card__meta">
+              <span>20 poems</span>
+              <span>Read aloud</span>
+              <span>Swipe slowly</span>
+            </div>
+          </div>
+          <img
+            class="cover-card__image"
+            src="assets/images/cover-poster.svg"
+            alt=""
+          />
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <section class="book-section" id="poetry-book" aria-labelledby="book-title">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">A digital road journal</p>
+            <h2 id="book-title">Open the poetry book</h2>
+          </div>
+          <div class="section-head__meta">
+            <p id="current-scene">Mountain Road</p>
+            <p id="current-duration">About five hours to thin the noise</p>
+          </div>
+        </div>
+
+        <div class="book-controls">
+          <div class="book-controls__left">
+            <button
+              class="icon-button"
+              id="prev-page"
+              type="button"
+              aria-label="Go to previous poem"
+            >
+              <span aria-hidden="true">←</span>
+            </button>
+            <div class="page-indicator" aria-live="polite">
+              <span id="page-current">01</span>
+              <span class="page-indicator__slash">/</span>
+              <span id="page-total">20</span>
+            </div>
+            <button
+              class="icon-button"
+              id="next-page"
+              type="button"
+              aria-label="Go to next poem"
+            >
+              <span aria-hidden="true">→</span>
+            </button>
+          </div>
+
+          <div class="book-controls__right">
+            <button
+              class="button button--ghost"
+              id="shuffle-page"
+              type="button"
+              aria-label="Jump to a random poem"
+            >
+              Shuffle Page
+            </button>
+          </div>
+        </div>
+
+        <div class="progress-shell" aria-hidden="true">
+          <div class="progress-line" id="progress-line"></div>
+        </div>
+
+        <p class="book-hint">
+          Swipe on mobile, drag on desktop, or use your keyboard arrows.
+        </p>
+
+        <div
+          class="speech-status"
+          id="speech-status"
+          role="status"
+          aria-live="polite"
+        ></div>
+
+        <div class="book-shell">
+          <div
+            class="book-track"
+            id="book-track"
+            tabindex="0"
+            role="region"
+            aria-label="Horizontally scrollable poetry book"
+          ></div>
+        </div>
+      </section>
+
+      <section class="closing" id="closing" aria-labelledby="closing-title">
+        <div class="closing__card">
+          <p class="eyebrow">Last page, still moving</p>
+          <h2 id="closing-title">Choose Your Next Five Hours</h2>
+          <p class="closing__copy">
+            Some roads are useful. Some roads rewrite the mood you arrived
+            with.
+          </p>
+          <div class="closing__actions">
+            <button class="button button--primary" id="start-again" type="button">
+              Start Again
+            </button>
+            <button class="button button--ghost" id="share-book" type="button">
+              Share This Book
+            </button>
+          </div>
+          <p class="closing__note">
+            Built for quiet weekends and roads with room for thought.
+          </p>
+        </div>
+      </section>
+    </main>
+
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="data/poems.js"></script>
+    <script src="script.js"></script>
+  </body>
+</html>
